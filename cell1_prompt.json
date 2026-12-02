@@ -1,7 +1,30 @@
 {
-  "motion": {
-    "subject_motion": "Steam gently rising from the Pongal pot, palm leaves moving softly in the breeze",
-    "camera_move": "Slow cinematic push-in",
-    "duration_seconds": 5
-  }
+  "subject": "A traditional Pongal celebration in a Tamil Nadu village courtyard",
+  "setting": {
+    "place": "A village courtyard in Thanjavur, Tamil Nadu",
+    "era": "Traditional Tamil village setting",
+    "time_of_day": "morning"
+  },
+  "lighting": "Warm natural sunlight",
+  "camera": {
+    "shot": "wide shot",
+    "lens": "35mm",
+    "angle": "eye level"
+  },
+  "palette": [
+    "turmeric yellow",
+    "leaf green",
+    "terracotta red",
+    "white"
+  ],
+  "style": "Photorealistic cinematic photography",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "text",
+    "watermarks",
+    "logos",
+    "modern buildings",
+    "unrealistic architecture",
+    "distorted faces"
+  ]
 }
